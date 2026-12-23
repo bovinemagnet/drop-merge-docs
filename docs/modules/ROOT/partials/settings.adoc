@@ -29,4 +29,4 @@ The screen is grouped into *Audio & feel*, *Accessibility*, *Game*, *Controls*, 
 
 *Content pack* is a card rather than a setting: it names the edition you are playing, how many tiers its ladder has, and its pack version -- the same version shown at the foot of the main menu.
 
-Settings also has a *Reset progress* button, which clears the best score and leaderboard for the edition you are playing, and a link to the *About* screen with the version, source link and licences.
+Settings also has a *Reset progress* button, which clears the best score and leaderboard for the edition you are playing, and a link to the *About* screen with the version, project link and licences.

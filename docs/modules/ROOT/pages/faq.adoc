@@ -75,7 +75,7 @@ See xref:settings.adoc[Settings].
 
 == What are tilt and shake controls?
 
-Optional motion controls on phones and tablets: tilt steers a falling piece left or right, and shake jostles the pile to knock pieces down.
+Motion controls on phones and tablets: optional tilt steers a falling piece left or right, and shake, which is always available, jostles the pile to knock pieces down.
 See xref:controls.adoc[Controls].
 
 == Which devices can I play on?

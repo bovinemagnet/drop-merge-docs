@@ -31,7 +31,7 @@ The first public release.
 * Chain scoring with an escalating multiplier, and a bonus for clearing the top of the ladder.
 * A local leaderboard of your ten best runs, and a saved best score.
 * An adjustable run timer, from one to ten minutes.
-* Optional tilt steering and shake controls on phones and tablets.
+* Shake controls and optional tilt steering on phones and tablets.
 * Sound effects and haptic feedback, each of which can be turned off.
 * Orchard and Twilight visual themes.
 * A Characters gallery showing every piece in the edition with a fact about it.
