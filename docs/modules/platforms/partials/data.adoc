@@ -5,9 +5,10 @@ Everything the game remembers is stored on your device, in the space the operati
 * a leaderboard of your ten best runs;
 * your best Daily Challenge score for each day, and your consecutive-day streak;
 * your settings -- difficulty, sound, haptics, run timer, theme and the rest;
-* in the *Collection* edition, which themes you have unlocked.
+* in the *Collection* edition, your experience level and which themes you have unlocked.
 
-None of it leaves the device, and none of it is visible to anyone else.
+The game never sends it anywhere, and none of it is visible to anyone else.
+If your device's own backup is turned on, the backup may include it.
 There is no account to delete.
 See the xref:ROOT:privacy.adoc[Privacy policy] for the full statement.
 
@@ -16,7 +17,7 @@ See the xref:ROOT:privacy.adoc[Privacy policy] for the full statement.
 Settings has a *Reset progress* button.
 It clears the *best score and the leaderboard for the edition you are currently playing*.
 
-It is worth knowing what it leaves alone: your Daily Challenge best scores and day streak, your unlocked themes in the Collection edition, your settings, and anything stored by the other editions you have installed.
+It is worth knowing what it leaves alone: your Daily Challenge best scores and day streak, your experience level and unlocked themes in the Collection edition, your settings, and anything stored by the other editions you have installed.
 Each edition is a separate app and keeps its own scores.
 
 == Uninstalling

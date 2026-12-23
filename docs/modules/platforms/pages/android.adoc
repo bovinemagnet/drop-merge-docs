@@ -34,8 +34,8 @@ image::android/gameplay.png["A run in progress on Android, showing the score, th
 
 include::partial$motion-controls.adoc[]
 
-Android does not ask for a permission before either control works.
-The motion sensor they both read needs no runtime permission on this platform, so no prompt ever appears.
+Android does not ask for a permission before any of these controls works.
+The motion sensor they all read needs no runtime permission on this platform, so no prompt ever appears.
 
 == Permissions
 
